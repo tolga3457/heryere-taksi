@@ -1,0 +1,47 @@
+<!DOCTYPE html>
+<html lang="tr">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Benim Harika Web Sitem</title>
+    <script src="https://cdn.tailwindcss.com"></script>
+    <style>
+        body { scroll-behavior: smooth; }
+    </style>
+</head>
+<body class="bg-gray-50 text-gray-800 font-sans">
+
+    <nav class="bg-white shadow-lg sticky top-0 z-50">
+        <div class="max-w-6xl mx-auto px-4">
+            <div class="flex justify-between items-center py-4">
+                <span class="text-2xl font-bold text-blue-600">Logo</span>
+                <div class="space-x-4">
+                    <a href="#home" class="hover:text-blue-500">Ana Sayfa</a>
+                    <a href="#about" class="hover:text-blue-500">Hakkımda</a>
+                    <a href="#contact" class="hover:text-blue-500">İletişim</a>
+                </div>
+            </div>
+        </div>
+    </nav>
+
+    <section id="home" class="h-screen flex items-center justify-center bg-gradient-to-r from-blue-500 to-indigo-600 text-white">
+        <div class="text-center">
+            <h1 class="text-5xl md:text-7xl font-extrabold mb-4">Hoş Geldiniz!</h1>
+            <p class="text-xl md:text-2xl opacity-90">Netlify üzerinde çalışan yeni web sitem.</p>
+            <a href="#about" class="mt-8 inline-block bg-white text-blue-600 px-8 py-3 rounded-full font-bold hover:bg-gray-100 transition">Keşfet</a>
+        </div>
+    </section>
+
+    <section id="about" class="py-20 max-w-4xl mx-auto px-4 text-center">
+        <h2 class="text-3xl font-bold mb-8">Neler Yapıyorum?</h2>
+        <p class="text-gray-600 leading-relaxed text-lg">
+            Buraya kendinle veya projenle ilgili bilgileri yazabilirsin. Bu site tamamen esnektir ve istediğin gibi düzenleyebilirsin.
+        </p>
+    </section>
+
+    <footer class="bg-gray-800 text-white py-10 text-center">
+        <p>&copy; 2024 Tüm Hakları Saklıdır.</p>
+    </footer>
+
+</body>
+</html>
